@@ -3234,27 +3234,28 @@
 - id: chiba-port-tower
   name_en: "Chiba Port Tower"
   name_ja: "千葉ポートタワー"
-  lat: 35.600422
-  lng: 140.097859
+  lat: 35.597222
+  lng: 140.101389
   address_ja: "千葉県千葉市中央区中央港1丁目"
   address_en: "1-chome Chuo-ko, Chuo-ku, Chiba"
+  official_source_url: "https://www.chiba-porttower.com/guide.php"
   prefecture: chiba
   municipality: chiba
   category: other
   visitability: public
-  visitability_note_en: "Observation tower on the port waterfront."
+  visitability_note_en: "The tower is inside Chiba Port Park, about 12 minutes on foot from Chiba-Minato Station. The map pin follows the tower's published geographic coordinates, rounded from degrees, minutes and seconds. Its fourth-floor observation deck is 113 m above ground. Admission is 420 yen for adults, 200 yen for elementary and junior high school students, and free below elementary-school age. June to September hours are 9 a.m. to 9 p.m.; October to May weekdays close at 7 p.m., weekends and public holidays at 8 p.m. Last entry is 30 minutes before closing. Normal closures include the fourth Monday of even months and December 28-31; check the official calendar, since maintenance and strong wind can change access."
   entry_fee: paid
   car_required: false
   nearest_station:
     name_en: "Chiba-Minato Station"
     name_ja: "千葉みなと駅"
     lines: ["JR Keiyo Line", "Chiba Monorail"]
-    walk_min: 6
-  travel_from:
-    tokyo: { minutes: 38, transfers: 0, fare_jpy: 440 }
+    walk_min: 12
   etiquette_en:
-    - "Deck tickets sold at the base."
-  last_verified: 2026-08-14
+    - "Do not enter the sloped grass beside the tower to reproduce an anime camera angle. The operator's December 5, 2026 safety notice identifies ground depressions and warns that rain may enlarge them. Stay on public paths and keep children away from the slope."
+    - "For a first visit, check your departure time before buying an observation-deck ticket; bus service is particularly limited, with one morning service on weekends and public holidays according to the official access guide. Work-related photo or film shoots require permission."
+    - "The anime appearance is a source-listed waterfront scene; this pin identifies the tower, not an exact camera position. Access, fares and the published coordinates were checked December 30, 2026."
+  last_verified: 2026-12-30
 
 - id: inage-kaigan
   name_en: "Inage Seaside Park"
