@@ -348,21 +348,24 @@
   lng: 139.772629
   address_ja: "東京都千代田区外神田1丁目"
   address_en: "Sotokanda 1-chome, Chiyoda, Tokyo"
+  official_source_url: "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=41"
   prefecture: tokyo
   municipality: chiyoda
   category: station
   visitability: public
+  visitability_note_en: "The Electric Town Gate is a JR ticket gate, distinct from JR's Central and Showa-dori gates and the separate Tokyo Metro or Tsukuba Express entrances. JR lists the Electric Town, Central and Showa-dori gates as staffed throughout train operating hours, whereas the Atre 1 gate is IC-card only and normally operates 7:00–23:00. For UDX, the operator directs visitors from the Electric Town Exit across Akiba Bridge, approximately three minutes on foot; the Metro Hibiya Line uses exit 3 and Tsukuba Express uses exit A1."
   entry_fee: free
   car_required: false
   nearest_station:
     name_en: "Akihabara Station"
     name_ja: "秋葉原駅"
-    lines: ["JR Yamanote", "Tsukuba Express"]
+    lines: ["JR Yamanote", "JR Keihin-Tohoku", "JR Chuo-Sobu"]
     walk_min: 0
   travel_from:
-    tokyo: { minutes: 5, transfers: 0, fare_jpy: 150 }
+    tokyo: { minutes: 5, transfers: 0, fare_jpy: 155 }
   etiquette_en:
-    - "Extremely busy; watch the step-free route map."
+    - "If arriving from Tokyo Station, the direct JR Yamanote train goes through Kanda and takes approximately four to five minutes on board. The December 2026 IC estimate is 155 yen under JR's revised 1–3 km fare; the 160-yen paper fare differs. This excludes time finding your way through the station."
+    - "Use JR's official three-level station map for elevators and step-free connections; do not assume all gates have the same access. The free public passage outside a gate is distinct from paid platforms, and the archived photo is not a current elevator map. Keep exits clear for commuters and do not treat the anime location listing as an exact camera position. Gate and fare information checked December 30, 2026; map pin verification retained."
   last_verified: 2026-08-13
 
 - id: akihabara-chuo-dori
@@ -372,11 +375,12 @@
   lng: 139.771981
   address_ja: "東京都千代田区外神田"
   address_en: "Sotokanda, Chiyoda, Tokyo"
+  official_source_url: "https://www.keishicho.metro.tokyo.lg.jp/kotsu/doro/hoko.html"
   prefecture: tokyo
   municipality: chiyoda
   category: shotengai
   visitability: public
-  visitability_note_en: "The main electronics and anime shopping street."
+  visitability_note_en: "Akihabara's Chuo-dori is normally a traffic street as well as a shopping area. The Metropolitan Police designate only the roughly 570-metre stretch between the Sotokanda 5-chome and Manseibashi intersections as a temporary pedestrian zone: usually Sundays 13:00–18:00 from April to September and 13:00–17:00 from October to March. Bad weather, year-end and other changes can cancel it. The police explicitly announced cancellation for Sunday January 3, 2027."
   entry_fee: free
   car_required: false
   nearest_station:
@@ -385,9 +389,10 @@
     lines: ["JR Yamanote"]
     walk_min: 2
   travel_from:
-    tokyo: { minutes: 5, transfers: 0, fare_jpy: 150 }
+    tokyo: { minutes: 5, transfers: 0, fare_jpy: 155 }
   etiquette_en:
-    - "Some shops ban photography. Look for signs."
+    - "Outside an active pedestrian closure, take photos from legal sidewalks and use marked crossings; stepping into the road for an anime scene is unsafe. Even during a closure, bicycles must be walked and motor vehicles are prohibited in the regulated stretch. Observe signs and shop photo restrictions."
+    - "The JR rail estimate shown is to Akihabara Station, not to every point along the street: from Tokyo the direct Yamanote line through Kanda is about four to five minutes on board, 155 yen by IC or 160 yen with a paper ticket at December 2026 fares. Start from the Electric Town Gate; the two-minute walk is an estimate to the nearby street, not to every point or to the broad map pin. Choose the particular cross street before walking. A street-wide anime association does not establish a camera position. Traffic rules and fares checked December 30, 2026; original map pin verification kept."
   last_verified: 2026-08-13
 
 - id: kotobuki-dori
@@ -1195,10 +1200,12 @@
   lng: 140.106301
   address_ja: "千葉県千葉市中央区中央港"
   address_en: "Chuo-ko, Chuo-ku, Chiba"
+  official_source_url: "https://www.city.chiba.jp/toshi/toshi/machizukuri/umibe_umibe/chibaminatokouwanryokuchi.html"
   prefecture: chiba
   municipality: chiba
   category: park
   visitability: public
+  visitability_note_en: "Chiba Minato is an area, not a single park or a verified anime camera point. For a concrete public waterfront stop, follow the sea-facing route from Chiba-Minato Station to Sanbashi Hiroba, about five minutes according to Chiba City. The square has a passenger boat pier, lawns, a paved plaza and a promenade toward Chiba Port Tower. The tower has its own entrance, hours and admission; the broad area pin and the tower photograph above are not exact directions to the square."
   entry_fee: free
   car_required: false
   nearest_station:
@@ -1206,10 +1213,9 @@
     name_ja: "千葉みなと駅"
     lines: ["JR Keiyo Line", "Chiba Urban Monorail"]
     walk_min: 5
-  travel_from:
-    tokyo: { minutes: 35, transfers: 0, fare_jpy: 440 }
   etiquette_en:
-    - "Harbour area; watch for industrial traffic."
+    - "For ordinary sightseeing or a personal group photo, the city says no event permit is needed at Sanbashi Hiroba. Professional drama or advertising shoots and organised events require advance permission. Area A is harbour green space, area B an urban park; their application categories and charges differ. Check the city's map if arranging any event or using equipment."
+    - "Avoid the pier's operating areas, do not obstruct passengers or enter industrial access roads, and follow signs on site. Smoking is prohibited in Sanbashi Hiroba. Public waterfront access does not mean the surrounding port facilities are open. Access and rules checked December 30, 2026; the original broad map pin's verification date remains unchanged."
   last_verified: 2026-08-13
 
 - id: shinanomachi-station
@@ -1556,21 +1562,22 @@
   lng: 139.637276
   address_ja: "東京都杉並区阿佐谷南1丁目"
   address_en: "Asagaya Minami 1-chome, Suginami, Tokyo"
+  official_source_url: "https://www.gotokyo.org/en/spot/671/index.html"
   prefecture: tokyo
   municipality: suginami
   category: shotengai
   visitability: public
+  visitability_note_en: "The Pearl Center is a neighbourhood shopping arcade, about 700 metres long. Start at the south exit of JR Asagaya Station rather than the north exit; the arcade begins close to the station. JR Chuo and Chuo-Sobu local services serve Asagaya; confirm your particular train stops here. Minami-Asagaya on the Tokyo Metro Marunouchi Line is an alternative for the southern end. The one-minute walk is to the station-side entrance, not the whole arcade."
   entry_fee: free
   car_required: false
   nearest_station:
     name_en: "Asagaya Station"
     name_ja: "阿佐ヶ谷駅"
-    lines: ["JR Chuo Line"]
+    lines: ["JR Chuo Line", "JR Chuo-Sobu Local"]
     walk_min: 1
-  travel_from:
-    tokyo: { minutes: 20, transfers: 0, fare_jpy: 210 }
   etiquette_en:
-    - "Covered arcade; lunch stalls get busy."
+    - "The covered street is useful on rainy days, with independent shops and places to eat. Each business sets its own hours, so a free public street does not mean every shop is open or free to enter. Its summer Tanabata decorations change annually, and the autumn jazz event extends to other venues around Asagaya; check the current event dates before a visit."
+    - "Bocchi the Rock! is listed as a likely neighbourhood association, not proof that a particular stall, doorway or photo angle appears on screen. Keep the pedestrian route open and obtain permission before taking photos inside shops. Access and event information checked December 30, 2026; the broad map pin retains its earlier verification."
   last_verified: 2026-08-13
 
 - id: nakano-sunmall
