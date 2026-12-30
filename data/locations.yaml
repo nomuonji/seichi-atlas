@@ -1710,24 +1710,25 @@
   name_ja: "秩父ミューズパーク"
   lat: 35.992984
   lng: 139.051788
-  address_ja: "埼玉県秩父市黒谷1787"
-  address_en: "1787 Kuroya, Chichibu, Saitama"
+  address_ja: "埼玉県秩父市別所・久那・寺尾・田村、小鹿野町長留"
+  address_en: "Chichibu City and Ogano Town, Saitama"
+  official_source_url: "https://www.muse-park.com/access"
   prefecture: saitama
   municipality: chichibu
   category: park
   visitability: public
-  visitability_note_en: "Hilltop park with city and mountain views."
+  visitability_note_en: "A car is not required. The park covers about 375 hectares across Chichibu and Ogano; its three zones run along a roughly 3 km promenade. From Ohanabatake, walk about 3 minutes to Seibu-Chichibu Station and take the P1 Gururin-go loop bus from stand 6; you can also board at Chichibu Station. The prefecture gives about 20 or 15 minutes on the bus from those stations respectively, depending on the stop. The old 40-minute park walk listed above is only an unverified estimate; it is not the prefecture's access guidance."
   entry_fee: free
-  car_required: true
+  car_required: false
   nearest_station:
     name_en: "Ohanabatake Station"
     name_ja: "御花畑駅"
     lines: ["Chichibu Railway"]
     walk_min: 40
-  travel_from:
-    tokyo: { minutes: 130, transfers: 2, fare_jpy: 1600 }
   etiquette_en:
-    - "Steep slopes; drive or take the loop bus."
+    - "For Muse Fountain, alight at Muse Park Chuo; for the observation deck, choose Tenbodai Iriguchi; for the northern scenic area, use Tabidachi no Oka. These are different stops, so select your destination before boarding."
+    - "Check the return timetable before exploring. The two loop directions have relatively few departures and different weekday and holiday times. There is no taxi rank in the park; call for a taxi if needed."
+    - "Park entry is free, but individual attractions may charge. Access information checked December 30, 2026; the map pin retains its earlier coordinate verification. Follow park rules and avoid blocking paths while taking photos."
   last_verified: 2026-08-13
 
 - id: kuki-station
