@@ -3135,22 +3135,24 @@
   lng: 140.125514
   address_ja: "千葉県千葉市若葉区源町280"
   address_en: "280 Minamotocho, Wakaba-ku, Chiba"
+  official_source_url: "https://www.city.chiba.jp/zoo/guide/"
   prefecture: chiba
   municipality: chiba
   category: park
   visitability: public
-  visitability_note_en: "Zoo with a safari train and animal shows."
+  visitability_note_en: "Use Dobutsukoen Station (Animal Park) on Chiba Urban Monorail, not Chiba Chuo Station. The zoo's official transport guide says the main gate is directly connected, about a 1-minute walk; trains take about 12 minutes from Chiba Station, 5 from Tsuga and 16 from Chiba-Minato. Regular opening is 9:30 a.m. to 4:30 p.m. with last entry at 4 p.m. The zoo normally closes Wednesdays (next day on a public holiday) and December 29 to January 1. Admission is 800 yen for high-school age and above; junior high school students and younger enter free. Check the official calendar before traveling."
   entry_fee: paid
   car_required: false
   nearest_station:
-    name_en: "Chiba Chuo Station"
-    name_ja: "千葉中央駅"
-    lines: ["Keiyo Line", "Chiba Monorail"]
-    walk_min: 25
-  travel_from:
-    tokyo: { minutes: 55, transfers: 1, fare_jpy: 620 }
+    name_en: "Dobutsukoen Station"
+    name_ja: "動物公園駅"
+    lines: ["Chiba Urban Monorail"]
+    walk_min: 1
+    official_urls: ["https://chiba-monorail.co.jp/index.php/info-timetable/station-info/doubutsukouen-station/"]
   etiquette_en:
-    - "Feeding allowed only at supervised areas."
+    - "Do not feed zoo animals your own food or food bought elsewhere in the zoo. The designated Wakuwaku Animal Field has its own organized feeding experiences; general zoo exhibits are not feeding areas."
+    - "An anime-location photograph is not a reason to block a viewpoint or reserve a spot. Live streaming is prohibited; commercial or monetized video/photo shoots require advance permission. Follow staff directions and share viewing space."
+    - "The existing anime links indicate possible locations, not confirmed frame matches. The visitor access and admission details were checked December 30, 2026; the map pin retains its original coordinate verification."
   last_verified: 2026-08-14
 
 # oregairu — Chiba city
