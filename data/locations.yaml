@@ -323,22 +323,22 @@
   lng: 139.772610
   address_ja: "東京都千代田区外神田4丁目14-1"
   address_en: "4-14-1 Sotokanda, Chiyoda, Tokyo"
+  official_source_url: "https://udx.jp/access/"
   prefecture: tokyo
   municipality: chiyoda
   category: other
   visitability: public
-  visitability_note_en: "Office and event complex; plaza is public."
+  visitability_note_en: "From JR Akihabara's Electric Town Exit, the site's official wayfinding map directs visitors along Akiba Bridge, about 3 minutes on foot. The Hibiya Line exit 3 is about 4 minutes; Suehirocho exit 1 and Tsukuba Express Akihabara exit A1 are about 3 minutes. UDX was completed in 2006 on the former Kanda produce-market site; the market moved in 1989. The building combines offices, public-facing dining and event venues, not a single unrestricted public attraction."
   entry_fee: free
   car_required: false
   nearest_station:
     name_en: "Akihabara Station"
     name_ja: "秋葉原駅"
-    lines: ["JR Yamanote", "Tsukuba Express"]
-    walk_min: 5
-  travel_from:
-    tokyo: { minutes: 5, transfers: 0, fare_jpy: 150 }
+    lines: ["JR Yamanote", "JR Keihin-Tohoku", "JR Chuo-Sobu", "Tokyo Metro Hibiya", "Tsukuba Express"]
+    walk_min: 3
   etiquette_en:
-    - "Plaza is public; offices are private."
+    - "For a plaza or exterior anime-location photo, stay on the ordinary visitor route and do not enter office or closed event areas. A building pin is not a guaranteed camera position. Event access and shop hours vary; check the operator's schedule."
+    - "If you need a rest stop, the floor guide lists dining on floors 1 through 3, and the facility guide lists multipurpose toilets on 1, 4 and 5 and a baby room on 4. Use only visitor facilities you are allowed to access. Access checked December 30, 2026; map pin retains its earlier verification."
   last_verified: 2026-08-13
 
 - id: akihabara-electric-town
@@ -1120,6 +1120,8 @@
   lng: 140.115979
   address_ja: "千葉県千葉市中央区新千葉1丁目"
   address_en: "1-chome Shin-Chiba, Chuo-ku, Chiba"
+  official_source_url: "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=989"
+  visitability_note_en: "Chiba Station is a transfer hub, not one shared ticket gate. JR's main routes include the Sobu Rapid, Chuo-Sobu local, Sobu Main, Narita, Sotobo and Uchibo lines. From Tokyo, the Sobu Rapid is a direct rail option; check the current timetable and fare rather than relying on the old fixed estimate. Use the Central Gate and signed monorail connection for Chiba Park or the zoo; the JR and monorail gates are separate even though their names match. The Chiba Park Exit and North Exit lead toward Chiba Park, while the South Exit leads toward Keisei Chiba."
   prefecture: chiba
   municipality: chiba
   category: station
@@ -1129,12 +1131,12 @@
   nearest_station:
     name_en: "Chiba Station"
     name_ja: "千葉駅"
-    lines: ["JR Sobu Line", "Chiba Urban Monorail"]
+    lines: ["JR Sobu Rapid", "JR Chuo-Sobu Local", "JR Sobu Main", "JR Narita", "JR Sotobo", "JR Uchibo", "Chiba Urban Monorail"]
     walk_min: 0
-  travel_from:
-    tokyo: { minutes: 40, transfers: 0, fare_jpy: 540 }
+    official_urls: ["https://www.jreast.co.jp/estation/station/info.aspx?StationCd=989", "https://chiba-monorail.co.jp/index.php/info-timetable/station-info/chiba-station/"]
   etiquette_en:
-    - "Busy transfer hub; keep to the left on escalators."
+    - "JR East asks passengers to stand still on escalators and use the handrail. Do not treat an empty side as a lane for walking or running; use stairs when you need to move faster."
+    - "The station has publicly accessible walkways, but platforms and areas inside ticket gates require a valid fare or entry ticket. Keep entrances clear when photographing station scenery and don't assume the likely anime association proves an exact camera spot. Access checked December 30, 2026; old map pin verification retained."
   last_verified: 2026-08-13
 
 - id: makuhari-messe
@@ -3186,24 +3188,24 @@
   name_ja: "千葉公園"
   lat: 35.619806
   lng: 140.117824
-  address_ja: "千葉県千葉市中央区弁天3丁目"
-  address_en: "3-chome Benten, Chuo-ku, Chiba"
+  address_ja: "千葉県千葉市中央区弁天3丁目1番1号"
+  address_en: "3-1-1 Benten, Chuo-ku, Chiba"
+  official_source_url: "https://www.city.chiba.jp/toshi/koenryokuchi/kanri/chuo-mihama/chibakouen.html"
   prefecture: chiba
   municipality: chiba
   category: park
   visitability: public
-  visitability_note_en: "Large central park with a lotus pond."
+  visitability_note_en: "Chiba Park is a free, always-open municipal park at Benten 3-1-1. The city gives two distinct approaches: about 10 minutes from JR Chiba Station's Chiba Park Exit or North Exit, or directly outside Chibakoen Station on Chiba Urban Monorail. Its roughly 16 hectares include cherry blossoms in spring, the Ohga lotus in summer, autumn foliage, boating and sports facilities. The park itself is free, but the boats and some other facilities charge and boat/shop regular closures are Mondays. Check the current facility map and detour notices before planning a specific visit."
   entry_fee: free
   car_required: false
   nearest_station:
-    name_en: "Chiba Station"
-    name_ja: "千葉駅"
-    lines: ["JR Sobu Line"]
-    walk_min: 12
-  travel_from:
-    tokyo: { minutes: 45, transfers: 0, fare_jpy: 540 }
+    name_en: "Chibakoen Station"
+    name_ja: "千葉公園駅"
+    lines: ["Chiba Urban Monorail"]
+    walk_min: 0
   etiquette_en:
-    - "Popular for evening walks."
+    - "For a waterside anime photo, remain on paths: the municipal park rules prohibit entering the pond, fishing, releasing animals, feeding birds/carp or picking plants. Dogs must be leashed and smoking is prohibited."
+    - "Do not block public paths or reserve an area to reproduce an anime shot. Professional photos and film shooting or exclusive event occupation require prior city permission. The anime listing identifies the central park, not a verified camera position. Access and visitor rules checked December 30, 2026; map pin retains earlier verification."
   last_verified: 2026-08-14
 
 - id: inohana-park
