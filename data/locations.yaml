@@ -413,10 +413,20 @@
     name_ja: "秋葉原駅"
     lines: ["JR Yamanote"]
     walk_min: 6
+    official_urls:
+      - "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=41"
   travel_from:
-    tokyo: { minutes: 6, transfers: 0, fare_jpy: 150 }
+    tokyo:
+      minutes: 6
+      transfers: 0
+      fare_jpy: 155
+      checked_at: "2027-01-01"
+      route_source_urls:
+        - "https://www.jreast.co.jp/2026unchin-kaitei/assets/pdf/kansen.pdf"
+      estimate_note_en: "The updated rail fare is Tokyo to Akihabara: 155 yen by IC or 160 yen with a paper ticket under JR East’s fare revision effective March 14, 2026. The train time and six-minute walk figures are older estimates, not a measured route for this street."
+  visitability_note_en: "The linked appearance is marked likely rather than confirmed; the exact street name and camera position have not been independently verified. Treat the map pin as tentative and check it against scene references before making a special trip."
   etiquette_en:
-    - "Back street; quieter than Chuo-dori."
+    - "Keep to public pavements and do not block the footpath or shop entrances."
   last_verified: 2026-08-13
 
 - id: seiseki-sakuragaoka-station
