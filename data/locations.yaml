@@ -2277,22 +2277,25 @@
   lng: 139.661776
   address_ja: "東京都世田谷区駒沢公園"
   address_en: "Komazawa-koen, Setagaya, Tokyo"
+  official_source_url: "https://www.tokyo-park.or.jp/park/komazawa-olympic/index.html"
   prefecture: tokyo
   municipality: setagaya
   category: park
   visitability: public
-  visitability_note_en: "Large sports park in Setagaya."
+  visitability_note_en: "The public park is free to enter; individual sports facilities have separate access and charges. This is the former second venue of the 1964 Tokyo Olympics. For a pilgrimage visit, the public central plaza and outdoor paths are distinct from ticketed competition venues. The park has several entrances, so allow extra time for the specific facility you intend to reach."
   entry_fee: free
   car_required: false
   nearest_station:
     name_en: "Komazawa-daigaku Station"
     name_ja: "駒沢大学駅"
-    lines: ["Tokyu Den-en-toshi"]
-    walk_min: 12
+    lines: ["Tokyu Den-en-toshi Line"]
+    walk_min: 15
   travel_from:
     tokyo: { minutes: 30, transfers: 1, fare_jpy: 300 }
   etiquette_en:
-    - "Running tracks close during events."
+    - "From Komazawa-daigaku Station, follow the park exit south along Jiyu-dori toward the east entrance; the park authority gives 15 minutes on foot. The sports venue operator notes that reaching some fields and courts from that exit can take about 25 minutes. For visitors with limited walking time, the Shibuya bus to Komazawa Park East Gate stops much closer to the park."
+    - "The park\u0027s roughly 2.1 km cycling and jogging routes run near ordinary pedestrian paths. Stay on the walking path rather than stopping in an active running or cycling lane for photographs. Individual facilities may have their own event schedules; check before relying on access. The anime appearance is marked likely, not an independently verified exact camera viewpoint."
+    - "Park access and facility information checked January 1, 2027 against the park and sports venue operators; the Tokyo Station fare and journey above remain an older approximate estimate."
   last_verified: 2026-08-13
 
 - id: futakotamagawa
